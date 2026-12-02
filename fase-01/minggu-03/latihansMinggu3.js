@@ -12,7 +12,7 @@ console.log(bidoata);
 
 
 // konversi
-let farenheit = (celcius)*9/5;
+let farenheit = (celcius)*9/5+32;
 console.log("total farenheit :",farenheit);
  
 // perhiutngan persegi panjang
@@ -28,13 +28,13 @@ console.log("umur saya adalah :",umur);
 //menit ke jam
 let jam = 135/60;
 let menit = 135%60;
-console.log(Math.round(jam),"jam",menit,"menit");
+console.log(Math.floor(jam),"jam",menit,"menit");
 
 // diskon dan pajak
 let harga = 250000;
 let hargadiskon = harga-(harga*0.20) ;
 let pajak  = hargadiskon*0.11;
-let hargafinal  = pajak;
+let hargafinal  = hargadiskon+pajak;
 
 console.log("total harga=",hargafinal);
 
@@ -42,6 +42,8 @@ console.log("total harga=",hargafinal);
 let a = 3;
 let c = a;
 let b = 7;
-console.log("nilai a=",a=b);
-console.log("nilai b=",c);
 
+
+console.log("nilai a=",a);
+console.log("nilai b=",c);
+console.log(b);
