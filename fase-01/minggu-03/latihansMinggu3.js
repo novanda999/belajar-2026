@@ -40,10 +40,17 @@ console.log("total harga=",hargafinal);
 
 // tukar nilai
 let a = 3;
-let c = a;
 let b = 7;
+let temp = a;
+
+a=b;
+b=temp;
 
 
 console.log("nilai a=",a);
-console.log("nilai b=",c);
+console.log("nilai b=",b);
 console.log(b);
+
+
+
+
